@@ -59,7 +59,6 @@ venv.bak/
 .streamlit/
 
 # Project-specific outputs
-screenshots/
 memory.json
 null
 
